@@ -1,6 +1,6 @@
-# Modelo de iniciação de conhecimento
+# Architectural Thinking Framework
 
-- [Modelo de iniciação de conhecimento](#modelo-de-iniciação-de-conhecimento)
+- [Architectural Thinking Framework](#architectural-thinking-framework)
   - [What](#what)
     - [Conceitos [c_tag]](#conceitos-c_tag)
     - [RoadMap](#roadmap)
