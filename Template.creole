@@ -1,5 +1,3 @@
-# Architectural Thinking Framework
-
 - [Architectural Thinking Framework](#architectural-thinking-framework)
   - [What](#what)
     - [Conceitos [c_tag]](#conceitos-c_tag)
