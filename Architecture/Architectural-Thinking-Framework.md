@@ -80,7 +80,7 @@ Each deliverable must comply with bellow values
   * Technology Components (support applications)
 
 
-![Architectural model](images/Screenshot%20from%202021-06-01%2021-11-49.png)
+![Architectural model](https://github.com/FernandoPinheiro/PBOK/blob/wiki-resources/architecture/images/Screenshot%20from%202021-06-01%2021-11-49.png)
 
 
 This is essence of Architectural Thinking and it isn't in contradiction to other more specialized models in the company.
